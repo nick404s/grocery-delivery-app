@@ -1,0 +1,16 @@
+version: "3.9"
+services:
+  api:
+    build: api/.
+    container_name: grocery-express-api
+    ports:
+      - "8080:8080"
+    environment:
+      LOGGING_FILE_PATH: "/tmp/grocery-express/logs"
+    volumes:
+      - "C:/temp/grocery-express/logs:/tmp/grocery-express/logs"
+  ui:
+    build: ui/.
+    container_name: grocery-express-ui
+    ports:
+      - "8081:8080"

@@ -1,0 +1,18 @@
+name: Validation Build
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  validation:
+    name: Validation
+    runs-on: self-hosted
+    steps:
+    - uses: actions/checkout@v3
+    - name: Build API image
+      run: docker build api/. --file api/Dockerfile --tag grocery-express-api:$(date +%s)
+    - name: Build UI image
+      run: docker build ui/. --file ui/Dockerfile --tag grocery-express-ui:$(date +%s)

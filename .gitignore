@@ -1,0 +1,9 @@
+tests/**/output/
+tests/**/output.csv
+jmeter.log
+target/
+*.orig
+.idea
+*.iws
+*.iml
+*.ipr

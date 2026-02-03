@@ -1,0 +1,14 @@
+.command-form {
+    margin-top: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #ced4da;
+}
+
+.command-form .submit-btn{
+    margin-top: 1rem;
+}
+
+.validation-error {
+    color: red;
+    font-size: 0.75rem;
+}

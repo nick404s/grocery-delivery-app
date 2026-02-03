@@ -1,0 +1,21 @@
+<div class="command-form">
+    <div class="row">
+        <h4>{{title}}</h4>
+        <div class="col">
+            <form [formGroup]="formGroup" (ngSubmit)="onSubmit()">
+                <div *ngFor="let field of fields; index as i" class="mb-3">
+                    <label for="field.id" class="form-label">{{field.label}}:</label>
+                    <input id="field.id" type="field.type" class="form-control" [formControlName]="field.controlName">
+                </div>
+                <button type="submit" class="btn btn-primary submit-btn">Send</button>
+                <div class="validation-error">{{validationErrors}}</div>
+            </form>
+        </div>
+        <div class="col">
+            <div class="mb-3">
+                <label for="command-result-{{id}}" class="form-label">Result</label>
+                <textarea [ngModel]="commandResult" class="form-control" id="command-result-{{id}}" rows="6"></textarea>
+            </div>
+        </div>
+    </div>
+</div>
